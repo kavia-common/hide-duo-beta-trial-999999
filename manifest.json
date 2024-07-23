@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "Remove Beta/Experiment/Trial on GitLab.com",
+    "description": "Remove Beta/Experiment/Trial on GitLab.com",
+    "version": "1.1",
+    "permissions": ["tabs"],
+    "content_scripts": [
+        {
+          "js": ["remove-gitlab-label.js"],
+          "matches": [
+            "https://gitlab.com/*"
+          ]
+        }
+      ]
+  }
